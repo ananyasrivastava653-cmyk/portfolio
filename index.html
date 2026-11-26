@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of an aspiring software developer and B.Tech Computer Science student.">
+  <title>Ananya Srivastava | Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="site-shell">
+    <header class="header">
+      <a class="logo" href="#home" aria-label="Go to home">&lt;YN<span>/&gt;</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <nav class="nav" id="nav">
+        <a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a>
+        <a href="#projects">Projects</a><a href="#contact" class="nav-cta">Let's talk <span>↗</span></a>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle color theme">☼</button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section" id="home">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR LEARNING & OPPORTUNITIES</div>
+          <p class="intro">Hello, I'm</p>
+          <h1>Ananya Srivastava<span class="accent">.</span></h1>
+          <h2>Aspiring <span class="gradient-text">Software Developer</span></h2>
+          <p class="hero-description">I'm a Computer Science student who enjoys turning ideas into practical digital experiences. I'm currently learning, building, and growing one project at a time.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#projects">Explore my work <span>↗</span></a>
+            <a class="button secondary" href="#contact">Get in touch</a>
+          </div>
+          <div class="hero-meta"><span>📍 India</span><span>✦ B.Tech CSE Student</span></div>
+        </div>
+        <div class="hero-art" aria-label="Decorative developer illustration">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="code-card">
+            <div class="code-top"><span></span><span></span><span></span><small>developer.js</small></div>
+            <pre><code><i>const</i> developer = {
+  name: <b>"Ananya Srivastava"</b>,
+  role: <b>"Student"</b>,
+  learning: [
+    <b>"Web Development"</b>,
+    <b>"Java"</b>,
+    <b>"SQL"</b>
+  ],
+  mindset: <b>"Keep building."</b>
+};
+
+developer.<em>create</em>();</code></pre>
+          </div>
+          <div class="float-chip chip-top">✦ Curious mind</div>
+          <div class="float-chip chip-bottom">⌘ Always learning</div>
+        </div>
+        <a class="scroll-hint" href="#about">SCROLL TO EXPLORE <span>↓</span></a>
+      </section>
+
+      <section class="section about-section" id="about">
+        <div class="section-heading"><p class="kicker">01 / ABOUT ME</p><h2>A little about <span class="gradient-text">my journey.</span></h2></div>
+        <div class="about-grid">
+          <div class="about-mark"><span>AS</span><small>LEARN · BUILD · GROW</small></div>
+          <div class="about-text">
+            <h3>Technology gives ideas a place to come alive.</h3>
+            <p>I'm a B.Tech Computer Science student in my second year, interested in software development, databases, and creating useful web experiences. I enjoy understanding how things work and then applying that knowledge through hands-on practice.</p>
+            <p>Right now, I'm strengthening my foundations in front-end development while exploring Java programming and SQL. My goal is to keep improving, collaborate with others, and build projects that solve real problems.</p>
+            <div class="mini-stats"><div><strong>01</strong><span>Curiosity first</span></div><div><strong>∞</strong><span>Learning mindset</span></div><div><strong>100%</strong><span>Growth focused</span></div></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="education">
+        <div class="section-heading"><p class="kicker">02 / EDUCATION</p><h2>My learning <span class="gradient-text">path.</span></h2></div>
+        <div class="timeline">
+          <article class="timeline-item"><div class="timeline-date">CURRENT</div><div class="timeline-content"><span class="timeline-dot"></span><h3>Bachelor of Technology — Computer Science</h3><p class="muted">Shri Ramswaroop Memorial University · India</p><p>Currently pursuing B.Tech in Computer Science and Engineering. Building foundations in programming, data structures, databases, and web technologies.</p><span class="tag">Currently in 2nd year</span></div></article>
+          <article class="timeline-item"><div class="timeline-date">PREVIOUS</div><div class="timeline-content"><span class="timeline-dot"></span><h3>Higher Secondary Education</h3><p class="muted">Add your school name · India</p><p>Add your stream, board, and passing year here.</p></div></article>
+        </div>
+      </section>
+
+      <section class="section skills-section" id="skills">
+        <div class="section-heading"><p class="kicker">03 / SKILLS</p><h2>Tools I'm learning <span class="gradient-text">& using.</span></h2><p class="section-subtitle">A growing toolkit. I'm focused on strengthening the fundamentals through regular practice.</p></div>
+        <div class="skills-grid">
+          <article class="skill-card"><div class="skill-icon orange">5</div><h3>HTML5</h3><p>Semantic structure & accessible content</p><div class="skill-track"><span style="width:82%"></span></div></article>
+          <article class="skill-card"><div class="skill-icon blue">✳</div><h3>CSS3</h3><p>Layouts, styling & responsive design</p><div class="skill-track"><span style="width:72%"></span></div></article>
+          <article class="skill-card"><div class="skill-icon yellow">JS</div><h3>JavaScript</h3><p>DOM basics & interactive features</p><div class="skill-track"><span style="width:48%"></span></div></article>
+          <article class="skill-card"><div class="skill-icon red">♨</div><h3>Java</h3><p>Programming fundamentals & problem solving</p><div class="skill-track"><span style="width:65%"></span></div></article>
+          <article class="skill-card"><div class="skill-icon purple">▤</div><h3>SQL</h3><p>Queries, tables & database concepts</p><div class="skill-track"><span style="width:42%"></span></div></article>
+          <article class="skill-card"><div class="skill-icon green">⌘</div><h3>Git & GitHub</h3><p>Version control & project hosting</p><div class="skill-track"><span style="width:35%"></span></div></article>
+        </div>
+        <p class="note">Skill indicators are self-assessments, not formal certifications.</p>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="section-heading"><p class="kicker">04 / PROJECTS</p><h2>Things I'm <span class="gradient-text">working on.</span></h2><p class="section-subtitle">A few examples of my learning journey. Replace these with your actual coursework or projects before submission.</p></div>
+        <div class="projects-grid">
+          <article class="project-card featured-project"><div class="project-visual visual-one"><span class="visual-label">01 / WEB</span><div class="browser-mock"><div class="browser-bar"><i></i><i></i><i></i></div><div class="mock-lines"><b></b><span></span><span></span><small></small></div></div></div><div class="project-info"><div class="project-type">FRONT-END DEVELOPMENT</div><h3>Personal Portfolio Website</h3><p>A responsive personal website built to introduce my background, skills, learning journey, and contact details.</p><div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a href="#contact" class="project-link">Discuss this project ↗</a></div></article>
+          <article class="project-card"><div class="project-visual visual-two"><span class="visual-label">02 / DATABASE</span><div class="database-art">▤<small>DATA<br>STRUCTURE</small></div></div><div class="project-info"><div class="project-type">DATABASE LEARNING</div><h3>SQL Practice Collection</h3><p>A collection of SQL exercises covering table creation, data manipulation, filtering, and joins.</p><div class="project-tags"><span>SQL</span><span>DBMS</span><span>Oracle</span></div><span class="project-link in-progress">Learning exercise · In progress</span></div></article>
+        </div>
+      </section>
+
+      <section class="contact-section section" id="contact">
+        <div class="contact-panel"><div><p class="kicker">05 / CONTACT</p><h2>Have an idea?<br><span class="gradient-text">Let's connect.</span></h2><p class="contact-copy">I'm open to learning opportunities, beginner-friendly collaborations, and connecting with people in tech. Feel free to reach out.</p></div>
+          <div class="contact-details"><a href="mailto:ananyasrivastava653@gmail.com" class="contact-link"><span>✉</span><div><small>EMAIL ME</small><strong>ananyasrivastava653@gmail.com</strong></div><b>↗</b></a><a href="https://github.com/" target="_blank" rel="noopener" class="contact-link"><span>⌘</span><div><small>GITHUB</small><strong>Add your GitHub username</strong></div><b>↗</b></a><a href="mailto:ananyasrivastava653@gmail.com" target="_blank" rel="noopener" class="contact-link"><span>in</span><div><small>LINKEDIN</small><strong>Email me instead</strong></div><b>↗</b></a></div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer"><a class="logo" href="#home">&lt;YN<span>/&gt;</span></a><p>Designed & built with curiosity. © <span id="year"></span> Ananya Srivastava</p><a href="#home" class="back-top">BACK TO TOP ↑</a></footer>
+  </div>
+</body>
+</html>
