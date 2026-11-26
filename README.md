@@ -1,25 +1,33 @@
-# Personal Portfolio Website
+# Ananya Srivastava — Personal Portfolio
 
-A responsive personal portfolio built with HTML, CSS and JavaScript.
+A responsive personal portfolio website built with HTML, CSS and JavaScript.
 
-## Before publishing
-1. Replace `Your Name` and `YN` in `index.html` with your name and initials.
-2. Update the college, school, email, GitHub and LinkedIn placeholders.
-3. Edit the education dates/details to match your actual history.
-4. Replace the sample project descriptions with projects you have genuinely completed. You can describe class exercises as learning exercises.
-5. Open `index.html` in a browser and test the navigation, theme toggle and mobile layout.
+## Education
+- B.Tech Computer Science student at Shri Ramswaroop Memorial University
+- Higher Secondary: New Public Inter College, Lucknow
+- Stream: Science (Physics, Chemistry and Mathematics)
+- Board: Uttar Pradesh Board
+- Completed: 2025
 
-## Publish using GitHub Pages
-1. Sign in to https://github.com and create a **new public repository** named `portfolio`.
-2. Upload `index.html`, `style.css`, `script.js`, and `README.md` (upload the files, not just the ZIP).
-3. Open the repository's **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select branch **main**, folder **/(root)**, then click **Save**.
-6. Wait a few minutes and refresh the Pages section. Your live URL will look like:
-   `https://YOUR-GITHUB-USERNAME.github.io/portfolio/`
-7. Open the live URL on your phone and test all sections and links.
+## Learning areas
+- Front-end development: HTML, CSS and JavaScript
+- Java programming and Data Structures & Algorithms
+- SQL and database concepts
 
 ## Technologies
-- HTML5
-- CSS3 (Grid, Flexbox, media queries)
-- JavaScript (DOM events, class toggling, Date)
+- HTML5 for page structure
+- CSS3 for styling, layouts and responsive design
+- JavaScript for mobile navigation, theme switching and dynamic year display
+
+## Run locally
+Open `index.html` in a web browser.
+
+## Deployment
+Published with GitHub Pages from the `main` branch and root folder.
+
+Live website: https://ananyasrivastava653-cmyk.github.io/portfolio/
+
+## Contact
+Email: ananyasrivastava653@gmail.com
+GitHub: https://github.com/ananyasrivastava653-cmyk
+LinkedIn: https://www.linkedin.com/in/ananya-srivastava-717047383/
